@@ -33,7 +33,7 @@
 
 3. 将第 1-10 位的内容作为网络名，第 12-16 位的内容作为网络密钥。例如网络名为 `P0ABB-017LK`，密钥为 `S1DZ1`。
 
-4. `[可扩展]` 若有额外需求，你可以以你需要的方式读取第 17 位及以后的内容，例如 `-V2`。PCL 约定默认不会对其进行处理。
+4. `[可扩展]` 若有额外需求，你可以以你需要的方式读取第 17 位及以后的内容，例如 `-V2`。基础的 PCL 约定会忽略它。
 
 <br />
 
@@ -60,7 +60,7 @@
 
 <br />
 
-除此之外，你还需要根据 [EasyTier 配置选项文档](https://easytier.cn/guide/network/configurations.html) 设置其他参数，不过 PCL 约定对其余参数不作要求。
+除此之外，你还需要根据 [EasyTier 配置选项文档](https://easytier.cn/guide/network/configurations.html) 设置其他参数，不过 PCL 约定对其他参数没有硬性要求。
 
 <br /> <br />
 
