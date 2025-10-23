@@ -3,7 +3,7 @@
 
 <br />
 
-简洁联机标记约定 _(Pure Connection Label，简称 PCL 约定)_ 是一个以尽量小的实现难度、尽量少的限制条件完成基础联机需求的轻量化约定。
+简洁联机标记约定 _(Pure Connection Label, 简称 PCL 约定 )_ 是一个以尽量小的实现难度、尽量少的限制条件完成基础联机需求的轻量化约定。
 
 你仅需实现本文中的约定，即可使用 [EasyTier](https://easytier.cn/) 与 PCL 启动器互相联机！
 
